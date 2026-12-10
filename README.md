@@ -60,28 +60,7 @@ My foundation is **HTML, CSS and JavaScript**, and I've also worked with **Java,
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| 🏥 [**Hospital Management System**](https://github.com/mdatifur/fall-26-27-hospital-management-system) <br> `In progress · finishing December 2026` | Team project (4 members) with Admin, Doctor, Receptionist and Patient dashboards. I'm building the Patient and Registration modules: doctor finder, live queue tracker, health record and appointment booking. | HTML, CSS, JavaScript |
-| ✈️ [**Travel Agency System**](https://github.com/quazi-saad/Travel-Agency-Using-Java) | Java desktop application with user registration and login, admin panel, domestic and international tour packages, custom package selection, payment, feedback and light/dark themes. | Java, Swing |
-| 🌐 [**Personal Portfolio Website**](https://github.com/quazi-saad/fall-26-27-wbt/tree/main/portfolio) | Clean, mobile-friendly portfolio showcasing my projects, skills and contact details. | HTML, CSS, JavaScript |
-| 🚇 [**Metro Rail Simulation**](https://github.com/quazi-saad/Computer-Graphics-Project) | 2D graphics simulation with animated trains, cars, traffic lights and buildings, plus interactive keyboard controls. | C++, OpenGL, GLUT |
-
-📂 More work is always available in my [repositories](https://github.com/quazi-saad?tab=repositories).
-
----
-
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img width="495" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=quazi-saad&show_icons=true&include_all_commits=true&rank_icon=github&card_width=495&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=2c5364&border_radius=10">
-</p>
-
-<p align="center">
-  <img width="495" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quazi-saad&layout=compact&langs_count=8&card_width=495&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=2c5364&border_radius=10">
-</p>
 
 <p align="center">
   <img width="495" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=quazi-saad&background=0d1117&border=2c5364&ring=58a6ff&fire=ff7b00&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=2c5364&border_radius=10">
