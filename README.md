@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/languages-banner.png" alt="Quazi Saad - programming languages banner" width="100%">
+<img src="languages-banner.png" alt="Quazi Saad - programming languages banner" width="100%">
 
 </div>
 
@@ -66,8 +66,8 @@ const saad = {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/quazi-saad/"><img src="assets/linkedin.svg" alt="LinkedIn" width="48" height="48"></a>
+<a href="https://www.linkedin.com/in/quazi-saad/"><img src="linkedin.svg" alt="LinkedIn" width="48" height="48"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:saad.quazi03@gmail.com"><img src="assets/gmail.svg" alt="Gmail" width="48" height="48"></a>
+<a href="mailto:saad.quazi03@gmail.com"><img src="gmail.svg" alt="Gmail" width="48" height="48"></a>
 
 </div>
