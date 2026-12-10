@@ -60,7 +60,6 @@
 <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML5" title="HTML5">
 <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS3" title="CSS3">
 <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React">
-<img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js">
 <img src="https://skillicons.dev/icons?i=wordpress&amp;theme=dark" alt="WordPress" title="WordPress">
 </p>
 
@@ -68,7 +67,6 @@
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" title="Node.js">
-<img src="https://skillicons.dev/icons?i=django&amp;theme=dark" alt="Django" title="Django">
 <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" alt="MongoDB" title="MongoDB">
 <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" title="MySQL">
 </p>
